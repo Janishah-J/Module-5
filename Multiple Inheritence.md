@@ -56,3 +56,6 @@ Enter second number: 4
 Summation: 24.0
 Subtraction: 16.0
 Division: 5.0
+
+## RESULT
+The Python program successfully demonstrates multiple inheritance by deriving Derived from Calculation1 and Calculation2, allowing a single object to perform summation (24.0), subtraction (16.0), and division (5.0).
