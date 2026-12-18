@@ -109,5 +109,5 @@ Age: 45
 Patient ID: P309
 Disease: Hypertension
 
-##RESULT
+## RESULT
 The Python program successfully demonstrates hierarchical inheritance by deriving both Employee and Patient from the base class Details, collecting user input for each, and displaying their complete records.
